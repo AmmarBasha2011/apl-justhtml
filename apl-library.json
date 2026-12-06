@@ -1,0 +1,20 @@
+{
+  "name": "justhtml",
+  "package": "justhtml",
+  "version": "1.0.0",
+  "title": "مكتبة justhtml — مكتبة justhtml للغة APL للغة APL",
+  "description": "مكتبة justhtml للغة APL. كلمات عربية للغة APL تلف حزمة justhtml.",
+  "entry": "justhtml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "justhtml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "justhtml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-justhtml"
+}
