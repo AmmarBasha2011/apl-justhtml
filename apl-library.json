@@ -3,7 +3,7 @@
  "package": "justhtml",
  "version": "1.0.0",
  "title": "مكتبة justhtml للغة APL",
- "description": "مكتبة justhtml للغة APL. كلمات عربية للغة APL تلف حزمة justhtml.",
+ "description": "تحليل HTML5 في بايثون بأسماء عربية: التدفّق والتحويل إلى Markdown.",
  "entry": "justhtml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
